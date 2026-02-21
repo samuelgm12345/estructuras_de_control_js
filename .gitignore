@@ -1,0 +1,27 @@
+# Dependencias y node_modules
+node_modules/
+jspm_packages/
+
+# Logs y bases de datos
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pids
+*.pid
+
+# Variables de entorno y secretos
+.env
+.env.test
+
+# Build y caché (Next.js, Nuxt.js, Vite, etc.)
+.next
+.nuxt
+dist
+build/
+.cache
+.parcel-cache
+.eslintcache
+
+# Archivos de sistema
+.DS_Store
